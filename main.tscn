@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://y3kinx2w4all"]
+
+[ext_resource type="Script" uid="uid://ctnhfqxwia611" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://bs8lqxuldl2pm" path="res://ball.gd" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://03ata5jawhbe" path="res://keeper.gd" id="2_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=1466311679]
+script = ExtResource("1_ig7tw")
+
+[node name="Goal" type="ColorRect" parent="." unique_id=620508818]
+offset_left = 121.0
+offset_top = 49.0
+offset_right = 534.0
+offset_bottom = 235.0
+color = Color(1, 1, 1, 0)
+
+[node name="Keeper" type="Polygon2D" parent="." unique_id=942914531]
+position = Vector2(320, 180)
+color = Color(0.0253638, 0.0253638, 0.025363795, 1)
+script = ExtResource("2_h2yge")
+
+[node name="Label" type="Label" parent="." unique_id=1799772365]
+offset_left = 34.0
+offset_top = -124.0
+offset_right = 111.0
+offset_bottom = -101.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=306561673]
+position = Vector2(323, 164)
+zoom = Vector2(0.7, 0.7)
+
+[node name="Ball" type="Polygon2D" parent="." unique_id=1574902168]
+position = Vector2(320, 380)
+script = ExtResource("2_0xm2m")
+
+[node name="GoalSound" type="AudioStreamPlayer2D" parent="." unique_id=910427770]
+
+[node name="SaveSound" type="AudioStreamPlayer2D" parent="." unique_id=2097349089]
+
+[node name="MissSound" type="AudioStreamPlayer2D" parent="." unique_id=1257457004]
